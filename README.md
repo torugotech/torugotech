@@ -1,6 +1,6 @@
 # Hi, I'm Victor Hugo 👋
 
-Business Administration undergraduate at **UFAM** and **R&D / Innovation Intern (NIT)** at **SIDIA**, bridging business strategy with **Data Engineering, ETL pipelines, and process automation**.
+Business Administration undergraduate at **UFAM** and **Research and Innovation Intern (NIT)** at **SIDIA**, bridging business strategy with **Data Engineering, ETL pipelines, and process automation**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-hugo-adm)
 

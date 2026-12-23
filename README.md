@@ -46,8 +46,8 @@ I believe technology exists to eliminate repetitive manual work and free up time
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="175em" src="https://github-readme-stats.shion.dev/api?username=torugotech&theme=dracula&hide_border=true&include_all_commits=true&count_private=false" />
-  <img height="175em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=torugotech&theme=dracula&hide_border=true&include_all_commits=true&count_private=false&layout=compact" />
+  <img height="175em" src="https://github-readme-stats.shion.dev/api?username=torugotech&theme=dracula&hide_border=false&include_all_commits=false&count_private=false" />
+  <img height="175em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=torugotech&theme=dracula&hide_border=false&include_all_commits=false&count_private=false&layout=compact" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=torugotech&theme=dracula&hide_border=true" />
